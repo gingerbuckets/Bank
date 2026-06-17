@@ -35,12 +35,12 @@ public class Bank {
     public void DisplayMoney(String CorrectPassword) {
         loopManager = true;
         while (loopManager) {
-            System.out.println("Enter your Password");
+            System.out.println("Enter your Password:");
             if (CorrectPassword.equals(getUsername())) {
                 System.out.println(getMoney());
                 loopManager = false;
             } else {
-                System.out.println("Incorrect Password");
+                System.out.println("Incorrect Password:");
             }
 
 
